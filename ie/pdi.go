@@ -190,8 +190,7 @@ func (p *PDIFields) ParseIEs(ies ...*IE) error {
 			if err != nil {
 				return err
 			}
-			p.SourceInterface = v
-
+			p.SourceInterfaceType = v
 		case IPMulticastAddressingInfo:
 			v, err := ie.IPMulticastAddressingInfo()
 			if err != nil {
